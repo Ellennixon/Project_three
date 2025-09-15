@@ -45,8 +45,8 @@ VISIT LIVE PREVIEW : [View on GitHub Pages](https://ellennixon.github.io/Project
 ---
 
 ## 🗂️ Folder Structure
-index.html
-style.css
+- index.html
+- style.css
 
 
 
