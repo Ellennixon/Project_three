@@ -1,0 +1,96 @@
+*{
+	margin:0px;
+	padding:0px;
+	box-sizing: border-box;
+}
+
+body{
+	color: #050505;
+	text-align: center;
+	background-color: #AD9E9E;
+}
+
+.notice-bord{
+	width: 800px;
+	margin: 20px auto;
+	padding: 20px;
+	border: 4px solid black;
+	background-color: #f0eded;
+}
+
+.header h1{
+	font-size: 40px;
+	color: #2c3e50;
+	text-decoration: underline;
+	margin-bottom: 10px;
+}
+
+.notice-bord h2{
+	font-size: 20px;
+	color: #8e44ad;
+	margin-top: 15px;
+}
+
+.latest ul, .events ol{
+	text-align: left;
+	margin-left: 30%;
+}
+
+.exam-schedule table{
+	width: 70%;
+	margin: 10px auto;
+	border: 2px solid black;
+}
+
+.exam-schedule th{
+	background-color: #b3a2a2;
+}
+
+.notes{
+	margin: 15px;
+	padding: 10px;
+	border: 2px dashed #c0392b;
+	background-color: #fff3f3;
+	font-style: italic;
+}
+
+.quick-info  details, summary{
+	text-align: left;
+	margin-left: 160px;
+}
+
+.quick-info p{
+	font-size: 25px;
+	font-weight: bold;
+	color: magenta;
+	margin-left: 160px;
+}
+
+.upload{
+	border: 2px solid black;
+	background-color: #fafafa;
+	width: 70%;
+	margin: 15px auto;
+	padding: 15px;
+}
+
+.upload input, .upload textarea{
+	border: 1px solid black;
+	margin: 5px;
+	padding: 5px;
+}
+
+.clg-contact p{
+	font-weight: bolder;
+}
+
+.clg-contact a{
+	text-decoration: none;
+}
+
+.foot{
+	margin-top: 20px;
+	background-color: #333;
+	color: #fff;
+	padding: 10px;
+}
